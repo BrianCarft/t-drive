@@ -1,0 +1,1 @@
+vless://e26ff4e9-d8a3-4267-a8c7-ca99d7b3b774@144.31.215.220:10059?type=tcp&encryption=mlkem768x25519plus.native.0rtt.Ptq6udKwiIYjLwcpjkiBljL7c6cKXrD8baJWt6IT6gY&security=reality&pbk=i_B0wr2bfSpjsEGiw54_G-iLJylwAjbwyIl_47CCAhY&fp=chrome&sni=wwwyandex.ru&sid=01a637a4&spx=%2F&flow=xtls-rprx-vision#AXISVPN-maxim1
